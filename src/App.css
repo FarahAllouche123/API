@@ -1,38 +1,75 @@
+
 .App {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+  background: #f0f2f5; 
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.App-link {
-  color: #61dafb;
+/* Titre principal */
+h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #0d00ff;
+  text-align: center;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+/* Grille des utilisateurs */
+.users {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+.card {
+  border: none !important;
+  border-radius: 15px !important;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+}
+
+/* Effet au survol d'une carte */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Image de profil */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+/* Texte et Titre */
+.card-title {
+  color: #007bff;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.card-text {
+  color: #6c757d;
+  font-style: italic;
+}
+
+/* Liste des détails (Ville, Code postal) */
+.list-group-item {
+  border: none !important;
+  font-size: 0.9rem;
+  color: #495057;
+  padding: 12px 20px !important;
+}
+
+.list-group-flush {
+  border-top: 1px solid #f8f9fa;
 }
